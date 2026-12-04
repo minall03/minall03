@@ -1,9 +1,9 @@
 # Hi, I'm Minal
 
-Fifth-year Biochemical Engineering student at **IIT BHU** (integrated BTech + MTech, graduating 2027), moving into **data analytics, data engineering and AI/ML**. I build end-to-end projects, write honest READMEs, and test my own work.
+I build end-to-end data analytics, data engineering and AI/ML projects, write honest READMEs, and test my own work.
 
 ## Looking for
-Data Analyst, Data Engineer, Data Scientist and AI/ML roles starting mid-2027, plus internships before then.
+Data Analyst, Data Engineer, Data Scientist and AI/ML roles.
 
 ## Projects
 
@@ -25,4 +25,4 @@ Data Analyst, Data Engineer, Data Scientist and AI/ML roles starting mid-2027, p
 Python · SQL · PySpark · Delta Lake · Snowflake · dbt · Airflow · scikit-learn · SciPy · Streamlit · Git and GitHub Actions
 
 ## Background
-Marketing and sponsorship experience alongside engineering, which helps me turn data into something a non-technical team can act on.
+Marketing and sponsorship experience alongside data work, which helps me turn analysis into something a non-technical team can act on.
