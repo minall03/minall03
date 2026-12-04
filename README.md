@@ -13,8 +13,8 @@ Data Analyst, Data Engineer, Data Scientist and AI/ML roles starting mid-2027, p
 | **ClickPath** | E-commerce funnel analysis, an A/B test read correctly (verdict: not significant) and a purchase-propensity model | Python, SciPy, scikit-learn, Streamlit, pytest, GitHub Actions | [Code](https://github.com/minall03/clickpath) · [Live](https://clickpath-ab.streamlit.app) · [Memo](https://minall03.github.io/clickpath/) |
 | **QueryPilot** | Safe text-to-SQL chat app: a read-only guard around every query and a 24-question accuracy benchmark | Python, sqlglot, SQLite, Streamlit, pytest, GitHub Actions | [Code](https://github.com/minall03/querypilot) · [Live](https://querypilot-sql.streamlit.app) |
 | **PayPulse** | Payments analytics: where UPI, card and netbanking payments fail, a cost-based fraud rule, and settlement reconciliation | Python, scikit-learn, Streamlit, pytest, GitHub Actions | [Code](https://github.com/minall03/paypulse) · [Live](https://paypulse-fintech.streamlit.app/) · [Console](https://minall03.github.io/paypulse/) |
+| **AskDocs** | Document Q&A that quotes and highlights its source and refuses when the documents do not cover the question, with a 30-question retrieval benchmark | Python, BM25 (from scratch), Streamlit, pytest, GitHub Actions | [Code](https://github.com/minall03/askdocs) · [Live](https://askdocs-nc.streamlit.app) |
 
-More on the way: document Q&A.
 
 ## How I work
 - Every project has a live demo, tests and CI.
