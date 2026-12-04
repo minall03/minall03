@@ -11,8 +11,9 @@ Data Analyst, Data Engineer, Data Scientist and AI/ML roles starting mid-2027, p
 |---|---|---|---|
 | **HireScope** | Hiring-intelligence platform for the Indian job market: which skills each data role actually asks for | Databricks (PySpark, Delta), Snowflake, dbt, Airflow, Streamlit, GitHub Actions | [Code](https://github.com/minall03/hirescope) · [Live](https://hirescope-aedtvhvbnpvu6hbppuknch.streamlit.app) |
 | **ClickPath** | E-commerce funnel analysis, an A/B test read correctly (verdict: not significant) and a purchase-propensity model | Python, SciPy, scikit-learn, Streamlit, pytest, GitHub Actions | [Code](https://github.com/minall03/clickpath) · [Live](https://clickpath-ab.streamlit.app) |
+| **QueryPilot** | Safe text-to-SQL chat app: a read-only guard around every query and a 24-question accuracy benchmark | Python, sqlglot, SQLite, Streamlit, pytest, GitHub Actions | [Code](https://github.com/minall03/querypilot) · [Live](https://querypilot-sql.streamlit.app) |
 
-More on the way: text-to-SQL, fintech analytics, document Q&A.
+More on the way: fintech analytics, document Q&A.
 
 ## How I work
 - Every project has a live demo, tests and CI.
