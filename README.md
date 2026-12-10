@@ -1,6 +1,6 @@
 # Hi, I'm Minal
 
-I build end-to-end data analytics, data engineering and AI/ML projects, write honest READMEs, and test my own work.
+I build end-to-end data analytics, data engineering and AI/ML projects.
 
 ## Looking for
 Data Analyst, Data Engineer, Data Scientist and AI/ML roles.
