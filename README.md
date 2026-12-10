@@ -21,19 +21,19 @@ Each has tests, results and a Limits section.
 
 | Area | Project | What it answers | Key result |
 |---|---|---|---|
-| Data engineering | [shopflow-etl](https://github.com/minall03/shopflow-etl) | Can messy order events be cleaned reliably (PySpark bronze/silver/gold)? | 627k rows in, 18k quarantined, 27k duplicates removed, 7 quality checks |
-| Data engineering | [cdc-lakehouse](https://github.com/minall03/cdc-lakehouse) | Can a table survive out-of-order and duplicated change events? | 400k changes replayed: 0 wrong rows vs oracle, crash-safe commits, time travel |
-| Data engineering | [late-data-streaming](https://github.com/minall03/late-data-streaming) | How long should a streaming job wait for late events? | Loss falls 0.65% to 0.003% as watermark grows 1 min to 2 h |
-| Analytics | [ab-testkit](https://github.com/minall03/ab-testkit) | Are experiment results trustworthy? | Peeking inflates false positives to 18.6% vs 5.1% sequential; real HIV-incentive RCT analysed |
-| Analytics | [churnlens](https://github.com/minall03/churnlens) | Where does a telco lose customers? | Month-to-month, 12 months or less: 54.8% of churn |
-| Analytics | [nyc-flight-delays](https://github.com/minall03/nyc-flight-delays) | What drives delays, and do raw carrier rankings mislead? | An hour's delay carries ~0.83 into the next; rain +11.8 min |
-| Data science | [uplift-lab](https://github.com/minall03/uplift-lab) | Who should be treated? | X-learner recovers effects in simulation; on 445-person RCT nothing beats random (reported honestly) |
-| Data science | [demand-forecast](https://github.com/minall03/demand-forecast) | Day-ahead electricity demand | Boosting MAE 0.146 vs 0.253 best naive; 80% interval only covers 72.9% |
-| Quant | [mm-sim](https://github.com/minall03/mm-sim) | How should a market maker quote under inventory risk? | Avellaneda-Stoikov halves PnL volatility for ~5% less mean PnL |
-| Quant | [options-lab](https://github.com/minall03/options-lab) | Pricing from first principles | Black-Scholes, trees, Monte Carlo, Heston, SVI |
-| Quant | [vol-regime-backtest](https://github.com/minall03/vol-regime-backtest) | Which volatility forecaster wins out of sample? | EWMA, GARCH, GJR, HAR-RV compared |
-| Quant | [ofi-microstructure](https://github.com/minall03/ofi-microstructure) | Does order-flow imbalance predict short-term price moves? | Simulated LOB study |
-| Systems | [lob-engine](https://github.com/minall03/lob-engine) | A matching engine in C++ | Two implementations, tested |
+| Data engineering | [shopflow-etl](https://github.com/minall03/shopflow-etl) · [Report](https://minall03.github.io/shopflow-etl/) | Can messy order events be cleaned reliably (PySpark bronze/silver/gold)? | 627k rows in, 18k quarantined, 27k duplicates removed, 7 quality checks |
+| Data engineering | [cdc-lakehouse](https://github.com/minall03/cdc-lakehouse) · [Report](https://minall03.github.io/cdc-lakehouse/) | Can a table survive out-of-order and duplicated change events? | 400k changes replayed: 0 wrong rows vs oracle, crash-safe commits, time travel |
+| Data engineering | [late-data-streaming](https://github.com/minall03/late-data-streaming) · [Report](https://minall03.github.io/late-data-streaming/) | How long should a streaming job wait for late events? | Loss falls 0.65% to 0.003% as watermark grows 1 min to 2 h |
+| Analytics | [ab-testkit](https://github.com/minall03/ab-testkit) · [Report](https://minall03.github.io/ab-testkit/) | Are experiment results trustworthy? | Peeking inflates false positives to 18.6% vs 5.1% sequential; real HIV-incentive RCT analysed |
+| Analytics | [churnlens](https://github.com/minall03/churnlens) · [Report](https://minall03.github.io/churnlens/) | Where does a telco lose customers? | Month-to-month, 12 months or less: 54.8% of churn |
+| Analytics | [nyc-flight-delays](https://github.com/minall03/nyc-flight-delays) · [Report](https://minall03.github.io/nyc-flight-delays/) | What drives delays, and do raw carrier rankings mislead? | An hour's delay carries ~0.83 into the next; rain +11.8 min |
+| Data science | [uplift-lab](https://github.com/minall03/uplift-lab) · [Report](https://minall03.github.io/uplift-lab/) | Who should be treated? | X-learner recovers effects in simulation; on 445-person RCT nothing beats random (reported honestly) |
+| Data science | [demand-forecast](https://github.com/minall03/demand-forecast) · [Report](https://minall03.github.io/demand-forecast/) | Day-ahead electricity demand | Boosting MAE 0.146 vs 0.253 best naive; 80% interval only covers 72.9% |
+| Quant | [mm-sim](https://github.com/minall03/mm-sim) · [Report](https://minall03.github.io/mm-sim/) | How should a market maker quote under inventory risk? | Avellaneda-Stoikov halves PnL volatility for ~5% less mean PnL |
+| Quant | [options-lab](https://github.com/minall03/options-lab) · [Report](https://minall03.github.io/options-lab/) | Pricing from first principles | Black-Scholes, trees, Monte Carlo, Heston, SVI |
+| Quant | [vol-regime-backtest](https://github.com/minall03/vol-regime-backtest) · [Report](https://minall03.github.io/vol-regime-backtest/) | Which volatility forecaster wins out of sample? | EWMA, GARCH, GJR, HAR-RV compared |
+| Quant | [ofi-microstructure](https://github.com/minall03/ofi-microstructure) · [Report](https://minall03.github.io/ofi-microstructure/) | Does order-flow imbalance predict short-term price moves? | Simulated LOB study |
+| Systems | [lob-engine](https://github.com/minall03/lob-engine) · [Report](https://minall03.github.io/lob-engine/) | A matching engine in C++ | Two implementations, tested |
 
 ## How I work
 - Every project has a live demo, tests and CI.
