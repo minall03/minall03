@@ -39,5 +39,3 @@ Python · SQL · PySpark · Delta Lake · Snowflake · dbt · Airflow · scikit-
 
 ## Background
 Marketing and sponsorship experience alongside data work, which helps me turn analysis into something a non-technical team can act on.
-
-Earlier, analytics-focused work (ClickPath, PayPulse, ab-testkit, churnlens, options-lab, vol-regime-backtest) is archived and still available under my repositories.
